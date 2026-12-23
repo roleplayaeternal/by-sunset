@@ -4,7 +4,7 @@ Downloads for the By Sunset Project Zomboid server.
 
 ## Join in one click
 1. You need Steam and your own copy of Project Zomboid (Build 42).
-2. Download **[BySunsetSetup.exe](https://github.com/roleplayaeternal/by-sunset/releases/latest/download/BySunsetSetup.exe)** and run it.
+2. Download **[BySunsetSetup.exe](https://github.com/roleplayaeternal/by-sunset/raw/main/pack/BySunsetSetup.exe)** and run it.
    Windows may say "Windows protected your PC": choose More info, then Run anyway.
 3. Double-click the **By Sunset** icon. It installs or updates the server's mods and starts the game already joining the server.
 

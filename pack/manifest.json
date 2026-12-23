@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "pack": "By Sunset",
+  "packVersion": "2026.12.23-0853",
+  "server": {
+    "name": "By Sunset",
+    "host": "103.214.109.106",
+    "port": 16261
+  },
+  "mods": [
+    {
+      "id": "BySunset",
+      "folder": "BySunset",
+      "version": "0.7.3",
+      "url": "BySunset-0.7.3.zip",
+      "sha256": "b95cf694d8ff813e7beafaac63636751e5c3ed6d4a9572a2b4186922977c1e7a",
+      "size": 269199
+    }
+  ],
+  "workshop": [
+    {
+      "id": "3803984183",
+      "name": "Project A-Life NPCs"
+    }
+  ],
+  "launcher": {
+    "version": "1.0.0",
+    "url": "BySunsetLauncher.exe",
+    "sha256": "902d213480dd79e77379c87e2eb37775a4ed58ad5972b41b536060d8c1132993"
+  }
+}
